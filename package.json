@@ -1,0 +1,16 @@
+{
+  "name": "@olympo/brand",
+  "version": "1.0.0",
+  "description": "Olympo brand metadata, logos and assets.",
+  "license": "UNLICENSED",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./symbol.svg": "./symbol.svg",
+    "./wordmark.svg": "./wordmark.svg",
+    "./wordmark-dark.svg": "./wordmark-dark.svg",
+    "./favicon.svg": "./favicon.svg",
+    "./BRAND.md": "./BRAND.md"
+  },
+  "files": ["index.js", "*.svg", "BRAND.md"]
+}
